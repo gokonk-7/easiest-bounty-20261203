@@ -1,0 +1,7 @@
+kit/
+competition.json
+requirements.json
+kit.tar.gz
+__pycache__/
+*.pyc
+/output/
